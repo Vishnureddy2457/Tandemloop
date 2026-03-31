@@ -9,3 +9,4 @@ This repository contains solutions for the Stage-1 Screening Test (Tandemloop).
 - Problem-2.py → Generate series of odd numbers till n
 - Problem-3.py → Generate conditional series of odd numbers till n
 - Problem-4.py → Count multiples of numbers [1-9] in given list
+- Problem-5.py → Problem Solving Questions for Entry Level Interviews
